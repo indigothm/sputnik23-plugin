@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sputnik23": {
+      "type": "http",
+      "url": "https://sputnik23-d2dd8d.mcp.sputnik23.com.au/mcp/sputnik23-d2dd8d"
+    }
+  }
+}

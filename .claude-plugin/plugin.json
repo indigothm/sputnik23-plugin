@@ -1,0 +1,17 @@
+{
+  "author": {
+    "email": "team@sputnik23.com.au",
+    "name": "Sputnik23",
+    "url": "https://sputnik23.com.au/"
+  },
+  "description": "Build and manage your MCPs",
+  "displayName": "Sputnik23",
+  "documentationUrl": "https://sputnik23.com.au/",
+  "homepage": "https://sputnik23.com.au/",
+  "icon": "./assets/icon.svg",
+  "name": "sputnik23",
+  "privacyPolicyUrl": "https://sputnik23.com.au/privacy",
+  "supportUrl": "https://sputnik23.com.au/support",
+  "termsOfServiceUrl": "https://sputnik23.com.au/terms",
+  "version": "1.0.0"
+}
